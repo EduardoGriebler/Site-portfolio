@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="particulas"></div>
+
+    <!-- NAVEGAÇÃO -->
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">Contatos</a>
+            </li>
+        </ul>
+    </nav>
+    
+    <div class="conteudo"></div>
+    <!-- INICIO -->
+    <main id="inicio" class="cabecalho">
+
+        <img src="./img/FotoPerfil.png" alt="Foto do Eduardo" class="foto-perfil">
+        <h1>Eduardo Griebler Rodrigues</h1>
+        <p class="cabecalho-sub-titulo">Desenvolvedor em Formação</p>
+
+    </main>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Sou um desenvolvedor em formação, atualmente cursando Análise e Desenvolvimento de Sistemas. Meu principal foco é a qualidade: sou extremamente organizado, detalhista e gosto de escrever códigos que sejam claros e fáceis de manter.
+                <br>
+                Busco uma oportunidade de estágio onde eu possa aplicar meu raciocínio analítico, meu aprendizado contínuo e minha colaboração em equipe.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+
+            <div class="projetos-card">
+                <a href="https://github.com/EduardoGriebler" 
+                target="_blank" class="projetos-link">
+                    <img src="./img/FotoGit.jpg" alt="projeto 1" class="projetos-imagem">
+                    <div class="caixa-textos-projetos">
+                        <h3 class="projetos-subtitulo">GitHub</h3>
+                        <p class="projetos-paragrafo">Este projeto é uma demonstração prática do meu aprendizado. Para ver meu processo de desenvolvimento, a estrutura do código e outros projetos, visite meu portfólio do GitHub.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="projetos-card">
+                <a href="https://linkedin.com/in/eduardo-griebler-rodrigues"
+                target="_blank" class="projetos-link">
+                    <img src="./img/FotoLinkedIn.jpg" alt="projeto 2" class="projetos-imagem">
+                    <div class="caixa-textos-projetos">
+                        <h3 class="projetos-subtitulo">LinkedIn</h3>
+                        <p class="projetos-paragrafo">Minha jornada de aprendizado contínuo também se reflete no meu perfil profissional. Acesse meu perfil no LinkedIn para saber mais sobre meus objetivos, ver meu resumo de carreira completo e nos conectarmos.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="projetos-card">
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiZDExM2VlZjgtNGQ2MS00ZmUyLTg5NzAtNzJlYTIwOGYyODVmIiwidCI6Ijg0M2IwOWU3LTc3MDAtNGMxNS1iMjY4LTE1MjA1OWNlZjAzZCJ9"       target="_blank" class="projetos-link">
+                    <img src="./img/Grafico.PNG" alt="projeto 3" class="projetos-imagem">
+                    <div class="caixa-textos-projetos">
+                        <h3 class="projetos-subtitulo">Power BI</h3>
+                        <p class="projetos-paragrafo">Dashboard de Recursos Humanos que apresenta indicadores como funcionários ativos, desligamentos e distribuição por gênero, facilitando o acompanhamento do quadro de pessoal e apoiando a gestão de pessoas.</p>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTATOS -->
+    <section id="contatos" class="contatos">
+    <h2 class="contatos-titulo">Entre em Contato</h2>
+
+    <form class="contatos-formulario" 
+          action="https://formspree.io/f/mnnojdlg" 
+          method="POST">
+
+        <div class="grupo-form">
+            <input placeholder="Nome" class="campo-form" id="nome" type="text" name="nome" required>
+        </div>
+
+        <div class="grupo-form">
+            <input placeholder="Seu Email" class="campo-form" id="email" type="email" name="email" required>
+        </div>
+
+        <div class="grupo-form">
+            <textarea class="campo-form" placeholder="Digite sua Mensagem" rows="6" id="mensagem" name="mensagem" required></textarea>
+        </div>
+
+        <button type="submit" class="botao-form">Enviar Mensagem</button>
+    </form>
+</section>
+
+<script src="js/scripts.js"></script>
+
+</body>
+
+</html>
