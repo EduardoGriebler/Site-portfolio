@@ -12,7 +12,7 @@ Abaixo está um GIF que demonstra o site:
 
 ![Demonstração do Site](https://github.com/user-attachments/assets/d0078ec3-6b43-4008-bb1d-35b23badcebf)
 
----
+Link para acessar o site: https://eduardogriebler.github.io/Site-portfolio
 
 ## 🛠️ Tecnologias Utilizadas
 
